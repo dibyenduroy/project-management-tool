@@ -1,0 +1,4 @@
+node_modules/
+project_management.db
+.DS_Store
+*.log
